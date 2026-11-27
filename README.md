@@ -1,4 +1,4 @@
-# Hi, I'm Lmdye1 👋
+# Hi, I'm Inchoo-l 👋
 
 **Software Development · Web Apps · AI Harnesses**
 
