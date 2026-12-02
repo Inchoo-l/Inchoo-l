@@ -1,6 +1,6 @@
 # Hi, I'm Inchoo-l 👋
 
-**Software Development · Web Apps · AI Harnesses**
+**Software Development · Web Apps**
 
 IT student in Japan, building practical software and web apps for everyday problems.
 
